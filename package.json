@@ -1,5 +1,5 @@
 {
-  "name": "mcp-baepsae",
+  "name": "@iflow-mcp/oozoofrog-mcp-baepsae",
   "version": "5.1.0",
   "mcpName": "io.github.oozoofrog/baepsae",
   "description": "Local MCP server for iOS Simulator and macOS app automation with a native Swift bridge",
@@ -14,7 +14,7 @@
   },
   "main": "dist/index.js",
   "bin": {
-    "mcp-baepsae": "dist/index.js"
+    "iflow-mcp_oozoofrog-mcp-baepsae": "dist/index.js"
   },
   "scripts": {
     "version:sync": "node -e \"var p=require('./package.json'),fs=require('fs');if(fs.existsSync('src'))fs.writeFileSync('src/version.ts','export const PACKAGE_NAME = \\\"'+p.name+'\\\";\\nexport const PACKAGE_VERSION = \\\"'+p.version+'\\\";\\n');if(fs.existsSync('native/Sources'))fs.writeFileSync('native/Sources/Version.swift','let BAEPSAE_VERSION = \\\"'+p.version+'\\\"\\n')\"",
